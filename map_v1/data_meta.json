@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-08T23:54:32+00:00",
- "snapshot_label": "9 Nov 2026",
+ "generated_at": "2026-11-16T00:08:53+00:00",
+ "snapshot_label": "16 Nov 2026",
  "totals": {
-  "EC": 38224,
-  "FC": 8336,
-  "CRZ": 559,
-  "all": 47119
+  "EC": 38467,
+  "FC": 8377,
+  "CRZ": 583,
+  "all": 47427
  },
  "excluded": {
-  "total": 7187,
+  "total": 7189,
   "by_category": {
    "EC Transfer": 3573,
    "EC Amendment": 1307,
@@ -18,33 +18,33 @@
    "EC Surrender": 56,
    "FC transfer": 40,
    "EC Splitting": 24,
-   "FC amendment": 19,
-   "CRZ Amendment": 6,
+   "FC amendment": 20,
+   "CRZ Amendment": 7,
    "CRZ Transfer": 2,
    "ToR Transfer": 1
   }
  },
  "upstream": {
   "EC": {
-   "layer_rows": 57328,
-   "granted_mapped": 38224,
+   "layer_rows": 57571,
+   "granted_mapped": 38467,
    "excluded": 7120
   },
   "FC": {
-   "layer_rows": 11299,
-   "granted_mapped": 8336,
-   "excluded": 59
+   "layer_rows": 11365,
+   "granted_mapped": 8377,
+   "excluded": 60
   },
   "CRZ": {
-   "layer_rows": 570,
-   "granted_mapped": 559,
-   "excluded": 8
+   "layer_rows": 595,
+   "granted_mapped": 583,
+   "excluded": 9
   }
  },
  "last_change": {
-  "added": 550,
-  "withdrawn": 1,
-  "amended": 34,
+  "added": 310,
+  "withdrawn": 0,
+  "amended": 13,
   "reclassified": 0
  },
  "source": "PARIVESH 2.0 KML_Edit (EC/FC/CRZ), granted only"
